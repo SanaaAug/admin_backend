@@ -1,0 +1,37 @@
+{
+  "name": "mock-api-servers",
+  "version": "1.0.0",
+  "description": "Split mock API servers for admin and employee management",
+  "main": "index.js",
+  "scripts": {
+    "start": "concurrently \"node admin-server.js\" \"node employee-server.js\"",
+    "start:admin": "node admin-server.js",
+    "start:employee": "node employee-server.js",
+    "dev": "concurrently \"nodemon admin-server.js\" \"nodemon employee-server.js\"",
+    "dev:admin": "nodemon admin-server.js",
+    "dev:employee": "nodemon employee-server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "cors": "^2.8.5", 
+    "helmet": "^7.1.0",
+    "express-rate-limit": "^7.1.5",
+    "uuid": "^9.0.1",
+    "pg": "^8.11.3",
+    "dotenv": "^16.3.1",
+    "concurrently": "^8.2.2"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2",
+    "nodemon": "^3.0.1"
+  },
+  "keywords": [
+    "mock",
+    "api",
+    "server",
+    "admin",
+    "employee"
+  ],
+  "author": "SanaaAug",
+  "license": "MIT"
+}
